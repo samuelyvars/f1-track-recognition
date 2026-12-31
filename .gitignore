@@ -1,0 +1,15 @@
+__pycache__/
+.DS_Store
+
+# Images and model weights: too heavy, or cannot be shared again
+data/satellite/*
+!data/satellite/sources.csv
+data/maps/*
+!data/maps/sources.csv
+data/real/*
+!data/real/README.md
+!data/real/sources_wikimedia.csv
+models/
+
+# My own test images
+tests/

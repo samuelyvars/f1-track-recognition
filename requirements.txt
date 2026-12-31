@@ -1,0 +1,9 @@
+numpy
+opencv-python
+pillow
+pyproj
+rasterio
+requests
+torch
+torchvision
+truststore
